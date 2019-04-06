@@ -12,11 +12,11 @@
       <li> Assassins creed black flag </li>
      </ul>
 
-     <ol>
+<ol>
 <li>Go to the programmors creed youtube channel</li>
 <li>subscribe</li>
 <li>watch all the videos</li>
 <li>practive practice practice</li>
-     </ol>
+</ol>
 </body>
 </html>
