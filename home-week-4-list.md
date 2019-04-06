@@ -13,7 +13,7 @@
      </ul>
 
      <ol>
-       <li>Go to the programmors creed youtube channel</li>
+<li>Go to the programmors creed youtube channel</li>
 <li>subscribe</li>
 <li>watch all the videos</li>
 <li>practive practice practice</li>
