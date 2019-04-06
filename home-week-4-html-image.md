@@ -5,6 +5,6 @@
           <title> Tutorial 7 - images </title>
      </head>
      <body>
-<img src="cornerstoneimage.jpg" />
+       <img src="htmlimage.jpg" alt"htmlimage.jpg"/> 
      </body>
 </html>
