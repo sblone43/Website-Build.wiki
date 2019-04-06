@@ -1,10 +1,11 @@
+<!DOCTYPE html>
 <html>
     <head>
       <meta charset="utf8"/>
       <title>This is my first web page</title>
     </head>
     <body>
-      <h1>this the biggest</h1>
+      <h1>This the biggest</h1>
       <h2>Tomatoes</h2>
       <h3>Medium header</h3>
       <h4>Almost the same size at the test</h4>
