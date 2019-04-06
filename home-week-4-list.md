@@ -18,3 +18,5 @@
 <li>watch all the videos</li>
 <li>practive practice practice</li>
      </ol>
+</body>
+</html>
