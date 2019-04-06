@@ -2,7 +2,7 @@
 <html>
     <head>
       <meta charset="utf8"/>
-      <title>Tutoial 5 - lists</title>
+<title>Tutoial 5 - lists</title>
     </head>
     <body>
      <ul>
